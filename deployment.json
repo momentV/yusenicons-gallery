@@ -1,0 +1,134 @@
+{
+  "sourceCommit": "9d95f98d81684726edef3a5fff4a7ede26d61308",
+  "version": "0.2.0",
+  "catalogueCount": 107,
+  "approvedReviewPages": [
+    "icon-review.html",
+    "batch1-a-review.html",
+    "batch1-b-review.html",
+    "batch1-c-review.html",
+    "batch1-d-review.html",
+    "batch1-e-review.html",
+    "batch2-a-review.html",
+    "batch2-b-r3-review.html",
+    "batch2-c-review.html",
+    "batch2-d-r2-review.html",
+    "batch3-a-review.html",
+    "batch3-b-r4-review.html",
+    "batch3-c-r6-review.html",
+    "batch3-d-r3-review.html",
+    "batch3-e-r2-review.html",
+    "batch3-f-review.html",
+    "batch4-a-r2-review.html",
+    "batch4-b-review.html",
+    "batch4-c-review.html",
+    "batch4-d-review.html",
+    "batch4-e-r2-review.html"
+  ],
+  "files": [
+    {
+      "path": ".nojekyll",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "batch1-a-review.html",
+      "sha256": "584a4334b429936396147306b9ffe1210084b16e42e32a133df50ce542214357"
+    },
+    {
+      "path": "batch1-b-review.html",
+      "sha256": "011d724c00a65e9352f15c25741729c81197d392a048b1b2406ee5ce9c6e55da"
+    },
+    {
+      "path": "batch1-c-review.html",
+      "sha256": "61b7b94634ae785d2c6e61bd00b57ad9867ec648b32343fe48511c779375efbf"
+    },
+    {
+      "path": "batch1-d-review.html",
+      "sha256": "78f74e9935ca571ed235f13e238c2cd1499dd0a2e70d7fe2e36b2d5644543766"
+    },
+    {
+      "path": "batch1-e-review.html",
+      "sha256": "8fa2c21f9a9e14dc2e63927da0354da9556f465c9b06bfed835ef051f64341cf"
+    },
+    {
+      "path": "batch2-a-review.html",
+      "sha256": "4e44282e17f62dcad563bc1f69a07bc60eb9d05a688cda6e22b4c707ae795f2f"
+    },
+    {
+      "path": "batch2-b-r3-review.html",
+      "sha256": "ebc489b40fe49958ef97d417348adbfc3acd08a60710d24305c4d6d4719f63fc"
+    },
+    {
+      "path": "batch2-c-review.html",
+      "sha256": "d4acb2850446363508735fe817c5f71b8b0c2faf1544d4547118d4eb7822f841"
+    },
+    {
+      "path": "batch2-d-r2-review.html",
+      "sha256": "ab62d267f1f8299c0e99438a160ef5f2db4fdadc576899a0d251925ec9236032"
+    },
+    {
+      "path": "batch3-a-review.html",
+      "sha256": "1a2f3b40f11a7b05a92a1d6ecf8cfaf361d3a349313c0fcbdef1ac1087d43299"
+    },
+    {
+      "path": "batch3-b-r4-review.html",
+      "sha256": "e02b6952b27eb02918dcd7f91c4d87eac8bd6a4160bd2c786ca5456d3c54f17d"
+    },
+    {
+      "path": "batch3-c-r6-review.html",
+      "sha256": "743ee0d34798e3b3a23e23fd8523f07dc4752301239649171f9e1e7ce3289ce0"
+    },
+    {
+      "path": "batch3-d-r3-review.html",
+      "sha256": "439ea3cdcaa7028f9aa9a4a0e709860fafe31e53d4c2aa3ca3c44a4e4b59a32a"
+    },
+    {
+      "path": "batch3-e-r2-review.html",
+      "sha256": "40d6cb6e765ecc4b81e6a6ccef00642d1f70c4eea342ecbeeb406e17f4fc8f5a"
+    },
+    {
+      "path": "batch3-f-review.html",
+      "sha256": "cef4f3c3810a0036c6df52d8b6f699a629e47f35f8c7c9bda0de8f110f76e5f1"
+    },
+    {
+      "path": "batch4-a-r2-review.html",
+      "sha256": "d8c346be70afaa906b76c939bf95785c4eadd1ec74b3a5adf7f76527e80ae9ed"
+    },
+    {
+      "path": "batch4-b-review.html",
+      "sha256": "7dacb9266361ab53a20cf069e97e63289783eb18ec9a02a70fd26c761926abd6"
+    },
+    {
+      "path": "batch4-c-review.html",
+      "sha256": "a479b7017f23511f1e46f38ff89510fa04e59be16f19bc9a06233e7d68c475f9"
+    },
+    {
+      "path": "batch4-d-review.html",
+      "sha256": "59d1cab183656ff9eb39b3c4ae185a83a64aaf2d28f7ce0771546a7a434aa838"
+    },
+    {
+      "path": "batch4-e-r2-review.html",
+      "sha256": "10a036a977d764096dfc2249dcdbe73d0a9ec1a48cec49232fb2cd6c7624395e"
+    },
+    {
+      "path": "icon-review.html",
+      "sha256": "38c5012fbd45f481ff472b534f3739925ca4428043ecd0a471c05d3d1c0e6291"
+    },
+    {
+      "path": "index.html",
+      "sha256": "b898c2760e05e78a8ba1bdf29c74bfc01e44da037ec821b67a5994f7abce98fa"
+    },
+    {
+      "path": "README.md",
+      "sha256": "d10282d29b32e5f5f373318757c3efea731cad3de2242d82aac5cddf4bfb0081"
+    },
+    {
+      "path": "assets/index-B5bH0s7E.css",
+      "sha256": "e422a78af4f62583a3e04624af97a172d40747d6259a3bf36047622e46283cee"
+    },
+    {
+      "path": "assets/index-Bl3UrVkI.js",
+      "sha256": "c8c93d4f73c99d104f0234b4175e518559a10a6767fd5ba640c0afdad55e6026"
+    }
+  ]
+}
