@@ -1,8 +1,8 @@
 # Yusen Icons Gallery
 
-Static deployment of the 107-icon catalogue with theme colors and an icon picker.
+Version 1.0.0: 132 icon groups, with theme colors and an icon picker.
 
-This repository contains production web assets only. Internal review pages stay in the private source repository.
+Production web assets only; source code and internal reviews remain in the private repository.
 
 Gallery: https://momentv.github.io/yusenicons-gallery/
 

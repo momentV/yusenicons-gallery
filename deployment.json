@@ -1,7 +1,7 @@
 {
-  "sourceCommit": "340f5a1dd06e2fac791f7be808915d13e1818795",
-  "version": "0.2.0",
-  "catalogueCount": 107,
+  "sourceCommit": "642b2ac2850c37823005c0ffaf01d1cddea3d821",
+  "version": "1.0.0",
+  "catalogueCount": 132,
   "approvedReviewPages": [],
   "files": [
     {
@@ -9,20 +9,20 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "path": "index.html",
-      "sha256": "e73762ffee2174ec8c3180ec6daf7b38e049d383d72fbc70e244d4ae8bf21220"
-    },
-    {
       "path": "README.md",
-      "sha256": "22a05e0cffcf667c76e00efe15e2c83fab1b42f93a3be321e36701dd42d54e8a"
+      "sha256": "e551589aed9328316d3def283060a2b30f04f11444176cad85ac3b3da0a4e272"
     },
     {
-      "path": "assets/index-Basd3h8R.js",
-      "sha256": "de6ff858ff8aaa18c31dc7452ad733ee15ab129532e5319d3834d4afe2d8ee41"
+      "path": "assets/index-CCJl2a7n.js",
+      "sha256": "a1c52f954c3b78377445d814e13928c74cfc33b13378a2cbdd0c2aac9c9e6f7c"
     },
     {
       "path": "assets/index-voWbGN-7.css",
       "sha256": "4770d2c9819f1ee5887429dc8121b10432a7ee8a0080e42d7b16482f18606456"
+    },
+    {
+      "path": "index.html",
+      "sha256": "0931ed9e129e0c4fdd1d40d4147420794943f5c69765494ee2bae1dfb77c7eba"
     }
   ]
 }
