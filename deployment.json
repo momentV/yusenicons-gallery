@@ -1,28 +1,85 @@
 {
-  "sourceCommit": "642b2ac2850c37823005c0ffaf01d1cddea3d821",
-  "version": "1.0.0",
-  "catalogueCount": 132,
-  "approvedReviewPages": [],
+  "version": "2.0.0",
+  "preparedAt": "2026-11-13T05:52:18.982Z",
+  "catalogueCount": 2070,
+  "sources": {
+    "iconpark": 1857,
+    "yusen": 213
+  },
+  "themes": [
+    "outline",
+    "filled",
+    "two-tone",
+    "multi-color"
+  ],
+  "fingerprint": "71f62e9dfd93a70019a7fef7dc499bf8e2e943414e8843cd6f316c993908a65e",
+  "galleryDigest": "7dea44fc34c7ed3dac9ccb97d98f8ae54bbdd6cdfa94a25f5b65b12b6a124baa",
+  "qualification": "Current actual-package three-engine gallery acceptance PASS; all deployed runtime files byte-identical",
+  "npmPackages": [
+    {
+      "name": "@yusenlab/core",
+      "version": "2.0.0",
+      "sha256": "894d831375be76ae91868c66658aaa476269b45dde8c52d5956c63be0bd3952a"
+    },
+    {
+      "name": "@yusenlab/icons",
+      "version": "2.0.0",
+      "sha256": "27795e4e41d6f51ce98123fc4198b099e745419cd4849f1b1c8385a179aaa1e6"
+    },
+    {
+      "name": "@yusenlab/icons-picker",
+      "version": "2.0.0",
+      "sha256": "94b4d3aceab380ab14946f24dd92a533aa31fe554a7504de0bdcd073725543de"
+    }
+  ],
+  "sourceCommit": "4d4c1957467609b2ca1c83d60096cd78ec60f442",
+  "previousStaticCommit": "507da704a8761da40fc88977974e5ca64b34e685",
+  "deploymentTarget": {
+    "url": "https://momentv.github.io/yusenicons-gallery/",
+    "repository": "momentV/yusenicons-gallery",
+    "branch": "main",
+    "path": "/"
+  },
   "files": [
     {
       "path": ".nojekyll",
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "c508298bc93b1694c74d04235274a73952831ea8087108cfc16714ee8032490b",
+      "bytes": 1065
+    },
+    {
+      "path": "LICENSE-ICONPARK",
+      "sha256": "81268f00802b1a9cffae4df43f78c3a0809845e03fef3da68f26ad2e4c49681e",
+      "bytes": 11352
     },
     {
       "path": "README.md",
-      "sha256": "e551589aed9328316d3def283060a2b30f04f11444176cad85ac3b3da0a4e272"
+      "sha256": "beca61221068a985bc1b62c6957b066fc089cf99434b00173bb6e88f39e6dc7d",
+      "bytes": 527
     },
     {
-      "path": "assets/index-CCJl2a7n.js",
-      "sha256": "a1c52f954c3b78377445d814e13928c74cfc33b13378a2cbdd0c2aac9c9e6f7c"
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "5bfb6848555b61855b8bc8f511e8325d5a9008f7874d10dc74df1252d3e7f1e4",
+      "bytes": 1039
     },
     {
-      "path": "assets/index-voWbGN-7.css",
-      "sha256": "4770d2c9819f1ee5887429dc8121b10432a7ee8a0080e42d7b16482f18606456"
+      "path": "assets/index-Bj6xOMlR.js",
+      "sha256": "868ccd0625608e1cd2049e472c4deea53e692f8ef3a4a1d44336d10fa2b34c4f",
+      "bytes": 3759803
+    },
+    {
+      "path": "assets/index-CMkMziOQ.css",
+      "sha256": "0c217ddb9bec020bb5caec6545d80d9f671828d2634ea1e320a773e7581d131a",
+      "bytes": 695005
     },
     {
       "path": "index.html",
-      "sha256": "0931ed9e129e0c4fdd1d40d4147420794943f5c69765494ee2bae1dfb77c7eba"
+      "sha256": "834562ae57d6485d7da61a0a0ae37cb96c75059f2a0d4d3a1d42877373e000b4",
+      "bytes": 682
     }
   ]
 }

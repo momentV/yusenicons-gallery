@@ -1,9 +1,9 @@
-# Yusen Icons Gallery
+# Yusen Icons Gallery 2.0.0
 
-Version 1.0.0: 132 icon groups, with theme colors and an icon picker.
+https://momentv.github.io/yusenicons-gallery/
 
-Production web assets only; source code and internal reviews remain in the private repository.
+2070 icons: 1857 pinned IconPark drawings and 213 approved Yusen business drawings. Four themes, search, drawing controls, real SVG/JSX export and picker.
 
-Gallery: https://momentv.github.io/yusenicons-gallery/
+Powered by @yusenlab/core, @yusenlab/icons and @yusenlab/icons-picker 2.0.0 from the verified release. Original artwork keeps its documented licenses; see LICENSE, LICENSE-ICONPARK and THIRD_PARTY_NOTICES.md.
 
-Packages: https://www.npmjs.com/package/@yusenlab/icons
+Only public static output is hosted here. Historical releases remain in Git history.
