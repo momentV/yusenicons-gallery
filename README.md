@@ -1,9 +1,7 @@
-# Yusen Icons Gallery 2.0.0
+# 驭胜 A1 演示中心 · 2.1.0
 
-https://momentv.github.io/yusenicons-gallery/
+[演示中心](https://momentv.github.io/yusenicons-gallery/) · [使用文档](https://momentv.github.io/yusenicons-gallery/#docs/getting-started)
 
-2070 icons: 1857 pinned IconPark drawings and 213 approved Yusen business drawings. Four themes, search, drawing controls, real SVG/JSX export and picker.
+交互示例展示图标选择、加载动效、动态菜单、共享配置、数值格式化和公式计算。建档与审版使用本地示例数据。
 
-Powered by @yusenlab/core, @yusenlab/icons and @yusenlab/icons-picker 2.0.0 from the verified release. Original artwork keeps its documented licenses; see LICENSE, LICENSE-ICONPARK and THIRD_PARTY_NOTICES.md.
-
-Only public static output is hosted here. Historical releases remain in Git history.
+This repository hosts the public static build of Yusen A1. See LICENSE, LICENSE-ICONPARK and THIRD_PARTY_NOTICES.md for attribution.

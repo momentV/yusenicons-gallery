@@ -1,51 +1,9 @@
 {
-  "version": "2.0.0",
-  "preparedAt": "2026-11-13T05:52:18.982Z",
-  "catalogueCount": 2070,
-  "sources": {
-    "iconpark": 1857,
-    "yusen": 213
-  },
-  "themes": [
-    "outline",
-    "filled",
-    "two-tone",
-    "multi-color"
-  ],
-  "fingerprint": "71f62e9dfd93a70019a7fef7dc499bf8e2e943414e8843cd6f316c993908a65e",
-  "galleryDigest": "7dea44fc34c7ed3dac9ccb97d98f8ae54bbdd6cdfa94a25f5b65b12b6a124baa",
-  "qualification": "Current actual-package three-engine gallery acceptance PASS; all deployed runtime files byte-identical",
-  "npmPackages": [
-    {
-      "name": "@yusenlab/core",
-      "version": "2.0.0",
-      "sha256": "894d831375be76ae91868c66658aaa476269b45dde8c52d5956c63be0bd3952a"
-    },
-    {
-      "name": "@yusenlab/icons",
-      "version": "2.0.0",
-      "sha256": "27795e4e41d6f51ce98123fc4198b099e745419cd4849f1b1c8385a179aaa1e6"
-    },
-    {
-      "name": "@yusenlab/icons-picker",
-      "version": "2.0.0",
-      "sha256": "94b4d3aceab380ab14946f24dd92a533aa31fe554a7504de0bdcd073725543de"
-    }
-  ],
-  "sourceCommit": "4d4c1957467609b2ca1c83d60096cd78ec60f442",
-  "previousStaticCommit": "507da704a8761da40fc88977974e5ca64b34e685",
-  "deploymentTarget": {
-    "url": "https://momentv.github.io/yusenicons-gallery/",
-    "repository": "momentV/yusenicons-gallery",
-    "branch": "main",
-    "path": "/"
-  },
+  "version": "2.1.0",
+  "site": "Yusen A1",
+  "entry": "index.html",
+  "preparedAt": "2026-12-18T03:34:12.037Z",
   "files": [
-    {
-      "path": ".nojekyll",
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "bytes": 0
-    },
     {
       "path": "LICENSE",
       "sha256": "c508298bc93b1694c74d04235274a73952831ea8087108cfc16714ee8032490b",
@@ -57,29 +15,149 @@
       "bytes": 11352
     },
     {
-      "path": "README.md",
-      "sha256": "beca61221068a985bc1b62c6957b066fc089cf99434b00173bb6e88f39e6dc7d",
-      "bytes": 527
-    },
-    {
       "path": "THIRD_PARTY_NOTICES.md",
-      "sha256": "5bfb6848555b61855b8bc8f511e8325d5a9008f7874d10dc74df1252d3e7f1e4",
-      "bytes": 1039
+      "sha256": "9e987615876407b60ba15915c23535034ae4ffa6febe1cef5955b71e7d2a82fc",
+      "bytes": 2101
     },
     {
-      "path": "assets/index-Bj6xOMlR.js",
-      "sha256": "868ccd0625608e1cd2049e472c4deea53e692f8ef3a4a1d44336d10fa2b34c4f",
-      "bytes": 3759803
+      "path": "assets/ApiReference-C5NOCU1h.js",
+      "sha256": "19515caa2f7b062f6a91a92edd2e3ebec09ba8bb4baad3bacedf1a0d787f989c",
+      "bytes": 468749
     },
     {
-      "path": "assets/index-CMkMziOQ.css",
-      "sha256": "0c217ddb9bec020bb5caec6545d80d9f671828d2634ea1e320a773e7581d131a",
-      "bytes": 695005
+      "path": "assets/Guide-BAYIWRaN.js",
+      "sha256": "63fb1d0aee4951c9d6f779644274fb9628a122e6e46074b33d76328124810104",
+      "bytes": 218900
+    },
+    {
+      "path": "assets/PublicLab-RI_Rq4Id.js",
+      "sha256": "12b96e1d0847c645a8d097a989c7cbe48262d885e1eddd2fcf88309ea230f2f6",
+      "bytes": 1447
+    },
+    {
+      "path": "assets/PublicPackage-CkcAEsce.js",
+      "sha256": "b471c988aee5cda81693a773b378a2513c76a84d39ec118ff37b2c8f8c490f44",
+      "bytes": 3440
+    },
+    {
+      "path": "assets/WorkflowSample-C6AC4L6G.js",
+      "sha256": "ff0a177a93e647f55b3266a69dcd6b2dd1a10e346961446ded3633b256ffa47a",
+      "bytes": 4775
+    },
+    {
+      "path": "assets/YusenProductSelectionIcon-UtCKCtR2.js",
+      "sha256": "451b4fb7aa6e5780527db555440e958eb963ea72d0106aa6dd9fc4bdb5401aa0",
+      "bytes": 3347
+    },
+    {
+      "path": "assets/chevron-left-0t-iuSV0.js",
+      "sha256": "6e0a53af6ed908b744f8b2f8cea525c9cc58fc2d44d9931a53f79af78f0c11d8",
+      "bytes": 119
+    },
+    {
+      "path": "assets/chrome-DAMIyJpz.js",
+      "sha256": "34e805dd8a516949e46db2efca6490ae027cdaab8c5e384a2d0f39e8107b794b",
+      "bytes": 749
+    },
+    {
+      "path": "assets/chrome-DXwCOIlr.css",
+      "sha256": "9406037c2c8fb9bded393721e831f4db1c817de85e803b598de7ea17d1ef9974",
+      "bytes": 5523
+    },
+    {
+      "path": "assets/demo-B2Sv-bn0.js",
+      "sha256": "f9b5668a07ee6a4ecca38f5199ef864ccdc048646bdeae94376e5294a9bfdc63",
+      "bytes": 15644
+    },
+    {
+      "path": "assets/demo-DGJY4RkQ.css",
+      "sha256": "0377ee09f61cd215c5331d81edbcebff38c96b05e43d53aa0a3d22f1741133d3",
+      "bytes": 54500
+    },
+    {
+      "path": "assets/demo-menu-data-DziCWpdJ.js",
+      "sha256": "9e5c9f8091bbac6e56bf7aa9b3ed3bb14553e9e6cef92a9e6bd6895b99ed6620",
+      "bytes": 3213
+    },
+    {
+      "path": "assets/dist-Dg74FuPT.js",
+      "sha256": "1e9df6cea05ac594e7a87e924a90bafcf7653e1133837912b3bddf1be9da4a3e",
+      "bytes": 51383
+    },
+    {
+      "path": "assets/dist-mK90guTR.js",
+      "sha256": "e1d8771c2eb76847e932054366df5ad685144106eb45fe9fd93c8622ffe77e38",
+      "bytes": 11075
+    },
+    {
+      "path": "assets/line-runner-B3IXHfZZ.js",
+      "sha256": "4e2c4e6adb655acb24f9bd9499de464bf73cd726a93ce88ae815d15d2ddf63e2",
+      "bytes": 13354
+    },
+    {
+      "path": "assets/motion-BHHt1iXy.js",
+      "sha256": "95e5c1c311c34541454c5730cfc7ca709f3e27da76663f0812f1a897537f0090",
+      "bytes": 96364
+    },
+    {
+      "path": "assets/motion-catalog-DnxdFg9k.js",
+      "sha256": "938afd16b912800f4b6bcbdb1ccf13298f391bea0f8592453bee870736603c46",
+      "bytes": 3584
+    },
+    {
+      "path": "assets/motion-y0cbCQQK.css",
+      "sha256": "caaee6469f0efd7273ee740e7fa0225a10ea23fe23e60cb197b93d9fb42d76ea",
+      "bytes": 13257
+    },
+    {
+      "path": "assets/pins-BBBoFEh3.js",
+      "sha256": "98801a94a2f1f128a965ec26bf76cf5a5d42354e5c9aa35d99de5b82d520d99b",
+      "bytes": 32091
+    },
+    {
+      "path": "assets/preload-helper-DI6fK4YD.js",
+      "sha256": "e5f43ea1adc3eaaa5ecc17401f2c69d4b7bfa1e95ec8510cb7853d60c5569c43",
+      "bytes": 17641
+    },
+    {
+      "path": "assets/samples-Dv35ii0o.js",
+      "sha256": "9fe11abb96919fb167524d4595deafd5b7cf89d41ea939d1e707e5cb1fd8ed76",
+      "bytes": 169814
+    },
+    {
+      "path": "assets/theme-CBI3ZsEN.js",
+      "sha256": "c8be0e39097577cca68668bd4f469c3467833d3c5aee0111b76e322fe10f8db1",
+      "bytes": 263509
+    },
+    {
+      "path": "assets/theme-Df_5e-Bc.css",
+      "sha256": "1790d6ef2e4bed9a1abe1c5a4adfc5b914e46dc1aab1f29c91f3318a05dd77b1",
+      "bytes": 43977
+    },
+    {
+      "path": "assets/workflow-BK56_PLI.js",
+      "sha256": "f30fe7834d642870cd6d31cc096ec54fef7741f739654f7657aabc60b664f842",
+      "bytes": 18477
+    },
+    {
+      "path": "assets/workflow-BqgKkEAj.css",
+      "sha256": "0d558e99b432e10093971dc23db2181215ea4ab3106ab06f14aec6af20afc345",
+      "bytes": 8958
     },
     {
       "path": "index.html",
-      "sha256": "834562ae57d6485d7da61a0a0ae37cb96c75059f2a0d4d3a1d42877373e000b4",
-      "bytes": 682
+      "sha256": "28438ede4ec0bdb1e55728d009a91f38f7678f46e4cf5d42e563c369b914dea1",
+      "bytes": 958
+    },
+    {
+      "path": "motion.html",
+      "sha256": "5010802cfd18f4dde05fb0159d5d0593e6ca908aee88582b585ff23483b623e6",
+      "bytes": 1236
+    },
+    {
+      "path": "workflow.html",
+      "sha256": "b1f9938f3a5c7ccef76ada151c943257622c5ebfe6b96ad44f947ad6e3b73f5b",
+      "bytes": 1328
     }
   ]
 }
